@@ -1,6 +1,9 @@
 # Discover ITBA at NAIT
 
-Astro + MDX source for **https://nait-itba.github.io/**, the NAIT-ITBA program discovery hub.
+> [!IMPORTANT]
+> **Published site** · [https://itba.ca/](https://itba.ca/)
+
+Astro + MDX source for the NAIT-ITBA program discovery hub.
 
 ## Develop
 
