@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 
-const site = 'https://nait-itba.github.io';
+const site = 'https://itba.ca';
 
 /**
  * Makes every link to another website open in a new tab. It runs once at the end of
@@ -18,7 +18,7 @@ function externalLinksInNewTab() {
   const anchor = /<a\b([^>]*)>([\s\S]*?)<\/a>/g;
   const rewrite = (html) => html.replace(anchor, (whole, attrs, inner) => {
     const href = /\bhref="(https?:\/\/[^"]*)"/.exec(attrs)?.[1];
-    if (!href || href.startsWith(site) || /\btarget=/.test(attrs)) return whole;
+    if (!href || href === site || href.startsWith(`${site}/`) || /\btarget=/.test(attrs)) return whole;
     return `<a${attrs} target="_blank" rel="noopener noreferrer">${inner}${note}</a>`;
   });
   return {
@@ -38,9 +38,27 @@ function externalLinksInNewTab() {
   };
 }
 
+function sitemap() {
+  return {
+    name: 'public-page-sitemap',
+    hooks: {
+      'astro:build:done': async ({ dir, pages }) => {
+        const urls = pages
+          .filter(({ pathname }) => !/^\/?404(?:\.html)?\/?$/.test(pathname))
+          .map(({ pathname }) => new URL(pathname, site).href)
+          .sort()
+          .map((url) => `  <url><loc>${url.replaceAll('&', '&amp;')}</loc></url>`)
+          .join('\n');
+        const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+        await writeFile(new URL('sitemap.xml', dir), xml);
+      },
+    },
+  };
+}
+
 export default defineConfig({
   site,
   output: 'static',
   trailingSlash: 'always',
-  integrations: [mdx(), externalLinksInNewTab()],
+  integrations: [mdx(), externalLinksInNewTab(), sitemap()],
 });

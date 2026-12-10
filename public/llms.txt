@@ -1,0 +1,24 @@
+# Discover IT Business Analysis at NAIT
+
+> Explore what business analysts do and how NAIT’s IT Business Analysis (ITBA) diploma could fit your career and learning goals.
+
+ITBA.ca provides examples and resources for prospective learners and working professionals. Use NAIT’s official program page for current diploma details and IIBA’s Business Analysis Standard for professional concepts.
+
+## Start here
+
+- [ITBA program fit](https://itba.ca/guides/itba-program-fit.md): Connect career interests and learning needs to business analysis practices and the diploma.
+- [Discover ITBA](https://itba.ca/): Overview and starting points for exploring the profession.
+- [Start your career preparation](https://itba.ca/start-your-career/): Explore the work and questions to ask before applying.
+- [Upgrade your industry skills](https://itba.ca/upgrade-your-skills/): Connect your existing experience to new skills.
+- [Frequently asked questions](https://itba.ca/faq/): Answers and links to help you explore fit.
+
+## Examples and coaching
+
+- [Business analysis in everyday life](https://itba.ca/business-analysis/): A campus room-booking example of investigating needs and comparing options.
+- [Exemplars](https://itba.ca/exemplars/): A fictional project showing analysis deliverables and how a team might organize its work.
+- [Career coaching prompt](https://itba.ca/prompts/business-analysis.md): Instructions for an opt-in conversation about career and learning goals.
+
+## Authoritative sources
+
+- [NAIT IT Business Analysis diploma](https://nait.ca/itbusiness): Official program link for current program details. The [full program URL](https://www.nait.ca/programs/it-business-analysis) is also available.
+- [IIBA’s The Business Analysis Standard](https://www.iiba.org/TheStandard): Professional concepts and practices.
