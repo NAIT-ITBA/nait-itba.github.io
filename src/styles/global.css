@@ -57,7 +57,7 @@ p + p { margin-top: 1rem; }
 .hero h1 span { color: var(--sky); }
 .hero-intro { font-size: 1.2rem; max-width: 48ch; margin-top: 26px; }
 .button-row { display: flex; align-items: center; gap: 20px 26px; flex-wrap: wrap; margin-top: 32px; }
-/* Homepage pathways: two audience entry points in the hero. The first (industry upskilling) is the page's one yellow, high-value button. */
+/* Homepage pathways: two audience entry points in the hero. The first (industry upskilling) is the hero's one yellow, high-value button; the coaching prompt below has the page's only other one. */
 .pathway-prompt { margin-top: 30px; font-size: .82rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--sky); }
 .pathways { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 620px; }
 .pathway { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 4px 16px; height: 100%; padding: 18px 20px; text-decoration: none; background: var(--midnight); color: #fff; border-radius: 6px; border: 2px solid transparent; }
@@ -306,16 +306,22 @@ p + p { margin-top: 1rem; }
   .button-yellow { min-width: 0; }
 }
 
+/* Accent callout: purple block with a yellow top line and button. Shared by the Our identity closing callout and the homepage coaching prompt. */
+.callout-accent { background: var(--nait-purple); color: #fff; border-top-color: var(--nait-yellow); }
+.callout-accent h2 { color: #fff; font-size: 1.9rem; margin-block: 0 20px; }
+.callout-accent p { margin-block: 15px; }
+.callout-accent .button-yellow { min-width: 0; max-width: 100%; }
+.callout-accent .text-link { color: #fce36a; }
+.callout-accent .text-link:hover { color: #fff; }
+.callout-accent a:focus-visible, .callout-accent button:focus-visible, .callout-accent summary:focus-visible { outline: 3px solid var(--nait-yellow); outline-offset: 3px; }
+@media (max-width: 800px) { .callout-accent { padding: 24px 20px; } }
+
 /* Our identity: blue stays the primary brand colour. Purple and yellow are reserved for the closing callout and its button. */
 .identity-page > h2 { margin-top: 55px; }
 .identity-page .identity-prompt { background: var(--mist); border-left: 3px solid var(--ook-blue); padding: 20px 24px; margin-block: 24px; }
-.identity-page .article-callout { background: var(--nait-purple); color: #fff; border-top-color: var(--nait-yellow); margin-top: 55px; }
-.identity-page .article-callout h2 { color: #fff; }
-.identity-page .article-callout .button-yellow { min-width: 0; max-width: 100%; }
-.identity-page .article-callout a:focus-visible { outline-color: var(--nait-yellow); }
+.identity-page .article-callout { margin-top: 55px; }
 @media (max-width: 800px) {
   .identity-page .identity-prompt { padding: 18px; }
-  .identity-page .article-callout { padding: 24px 20px; }
 }
 
 /* Strong callout: the purple-and-yellow block for a page's most important messages. Use sparingly. */
