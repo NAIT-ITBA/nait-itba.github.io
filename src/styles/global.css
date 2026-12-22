@@ -356,3 +356,12 @@ p + p { margin-top: 1rem; }
 .touchpoints strong { font-family: var(--heading-font); color: var(--midnight); font-size: 1.1rem; }
 .touchpoints span { font-size: 1rem; line-height: 1.45; color: var(--muted); }
 .prose .button-row { margin-top: 20px; }
+
+/* Your success: the personal study vault beside the assignment vaults. */
+.vault-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-block: 28px; }
+.vault-pair > section { background: var(--mist); border-top: 4px solid var(--ook-blue); padding: 24px 26px; }
+.vault-pair > section + section { border-top-color: var(--midnight); }
+.vault-pair h3 { margin: 0; }
+.vault-pair .vault-purpose { margin: 6px 0 14px; color: var(--sky); font-weight: 600; }
+.vault-pair ul { margin: 0; padding-left: 20px; }
+@media (max-width: 640px) { .vault-pair { grid-template-columns: 1fr; gap: 16px; } }
