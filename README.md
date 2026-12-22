@@ -74,7 +74,7 @@ Only files in the generated `dist/` artifact are deployed. Other organization re
 
 Keep internal planning, student records, consent records, credentials, and unapproved student material outside this public repository. Review program wording and media before adding them.
 
-The site itself has no forms or analytics. Assets, body fonts, and the Mermaid renderer are served from the site. The Exemplars page uses client-side Mermaid rendering and explicitly requested third-party Camunda and Trello iframes; those providers control their own network requests, cookies and access requirements. The Trello iframe uses its compact `.html` preview because its full board page blocks framing; a direct board link is always present. **Industry loads from Adobe Fonts**, including Adobe's stylesheet/font network requests.
+The site itself has no forms or analytics. Assets, body fonts, and the Mermaid renderer are served from the site. The Exemplars page uses client-side Mermaid rendering and explicitly requested third-party Camunda and Trello iframes, and the homepage embeds the program introduction from NAIT’s YuJa video service (`src/components/IntroVideo.astro`); those providers control their own network requests, cookies and access requirements. The Trello iframe uses its compact `.html` preview because its full board page blocks framing; a direct board link is always present. **Industry loads from Adobe Fonts**, including Adobe's stylesheet/font network requests.
 
 > [!IMPORTANT]
 > GitHub Pages also logs visitor IP addresses for security. Do not describe the hosting arrangement as collecting no data.

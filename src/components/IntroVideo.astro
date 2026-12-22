@@ -1,0 +1,21 @@
+---
+const video = 'https://nait.video.yuja.com/V/Video?v=1518913&node=8415935&a=116017350';
+---
+<section class="intro-video shell" aria-labelledby="video-title">
+  <div>
+    <p class="eyebrow">Welcome to ITBA</p>
+    <h2 id="video-title">Meet the IT Business Analysis program.</h2>
+    <p>This short welcome for new students introduces the business analyst as an agent of change. Still exploring? See what ITBA is about before you choose your next step.</p>
+    <p><a class="text-link" href={video}>Open the video in YuJa <span aria-hidden="true">↗</span></a></p>
+  </div>
+  <iframe src={`${video}&preload=false`} title="Introduction to the IT Business Analysis program at NAIT" width="560" height="315" loading="lazy" allowfullscreen></iframe>
+</section>
+
+<style>
+  .intro-video { display: grid; grid-template-columns: 1fr 1.7fr; gap: 50px; align-items: center; padding-block: 70px 30px; }
+  .intro-video h2 { margin-bottom: 1.2rem; }
+  iframe { box-sizing: content-box; display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-top: 6px solid var(--ook-blue); background: var(--midnight); }
+  @media (max-width: 800px) {
+    .intro-video { grid-template-columns: 1fr; gap: 28px; padding-block: 45px 10px; }
+  }
+</style>
