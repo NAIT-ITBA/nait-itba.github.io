@@ -10,6 +10,8 @@ ITBA.ca is an internal ITBA hub. It presents information about IT Business Analy
 - [Discover ITBA](https://itba.ca/): Overview and starting points for exploring the profession.
 - [Start your career preparation](https://itba.ca/start-your-career/): Explore the work and questions to ask before applying.
 - [Upgrade your industry skills](https://itba.ca/upgrade-your-skills/): Connect your existing experience to new skills.
+- [Your success](https://itba.ca/your-success/): Study strategy and portfolio guidance for ITBA students.
+- [Student welcome guide](https://start.itba.ca/): Download and set up the ITBA Study Desk, a private Obsidian vault kept on the student's own computer.
 - [Frequently asked questions](https://itba.ca/faq/): Answers and links to help you explore fit.
 
 ## Examples and coaching
