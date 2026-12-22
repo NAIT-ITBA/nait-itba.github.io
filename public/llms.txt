@@ -2,7 +2,7 @@
 
 > Explore what business analysts do and how NAIT’s IT Business Analysis (ITBA) diploma could fit your career and learning goals.
 
-ITBA.ca provides examples and resources for prospective learners and working professionals. Use NAIT’s official program page for current diploma details and IIBA’s Business Analysis Standard for professional concepts.
+ITBA.ca is an internal ITBA hub. It presents information about IT Business Analysis and links out to NAIT-branded materials. It provides examples and resources for prospective learners and working professionals. Use NAIT’s official program page for current diploma details and IIBA’s Business Analysis Standard for professional concepts.
 
 ## Start here
 

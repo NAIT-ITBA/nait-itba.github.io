@@ -39,7 +39,7 @@ Astro generates static HTML in `dist/`. No server runtime, database, account sys
 - `src/layouts/BaseLayout.astro` — document metadata, Adobe Fonts embed, header, and footer.
 - `src/styles/global.css` — shared design tokens, typography, layout, and responsive styles.
 - `src/assets/` — source images optimized by Astro at build time.
-- `public/brand/` — official NAIT logo assets served unchanged.
+- `public/favicon.svg` — plain “BA” browser-tab icon in the site colours; not a NAIT mark.
 
 Internal links start at `/`, because this repository is the organization's root website. Do not set an Astro `base` to the repository name. `site` is configured as `https://nait-itba.github.io`.
 
@@ -54,7 +54,7 @@ Brand reference: [NAIT IT Business Analysis](https://nait.ca/itbusiness), inspec
 - **Headings:** Industry Regular/Bold, using the site owner's supplied Adobe Fonts web project: `https://use.typekit.net/qec7wiv.css`. Its current CSS uses `font-display: auto`; the project owner can select Swap in Adobe Fonts. Font files are served by Adobe and are not copied into this repository.
 - **Body:** Source Sans 3, self-hosted through `@fontsource/source-sans-3`; Latin 400, 600, and 700. This also supplies the fallback if Industry cannot load.
 - **Colours:** Midnight `#002d74`, Ook Blue `#00a0df`, and Sky `#005cb9`. Bright blue is an accent; darker blue is used for readable text on white.
-- **Logo:** [NAIT inverted logo](https://www.nait.ca/App_Themes/NAIT.caStyles/img/nait-logo-inverted-web.svg) and [shield](https://www.nait.ca/App_Themes/NAIT.caStyles/img/nait-logo-shield.svg), downloaded from the official website.
+- **Logo:** None. The site is an internal ITBA hub: it presents ITBA information and links out to NAIT-branded materials. Do not add the NAIT logo or shield, including as the browser-tab icon. The header and footer state the site’s role in text; fonts, colours and messaging carry the identity.
 - **Photography:** [Program-page image](https://assets-us-01.kc-usercontent.com/d6a9597f-2e6e-0006-ad27-50e384133464/bcc04eaf-d5da-4f4f-a09f-b44bd8b041b0/it-business-analysis-1920x1080.jpg). Retained locally and optimized into responsive WebP images.
 
 NAIT branding and photography retain their existing ownership and usage restrictions. Public repository visibility does not grant a license to reuse them. Dependencies and fonts retain their respective licenses.
